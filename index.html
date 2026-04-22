@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Eseménynapló</title>
+</head>
+<body>
+    <div id="app">
+        <div id="log-container"></div>
+
+        <div class="controls">
+            <select id="event-type">
+                <option value="info">info</option>
+                <option value="warn">warn</option>
+                <option value="error">error</option>
+            </select>
+            <input type="text" id="event-desc" placeholder="Esemény leírása">
+            <button id="add-btn">Hozzáadás</button>
+        </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
